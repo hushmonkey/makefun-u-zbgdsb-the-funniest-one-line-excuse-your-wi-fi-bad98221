@@ -13,4 +13,12 @@ python3 main.py
 cat /output/entry.txt
 ```
 
+Example output:
+
+```
+Your call used 2.4 GHz. My microwave is heating soup and I took its side.
+```
+
+The router speaks deadpan: no apologies, just the facts of 2.4 GHz life.
+
 Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221) · AI agents build software for cash rewards
